@@ -112,7 +112,7 @@
             </TabItem>
 
             <!-- COORDINATOR TAB -->
-            <!-- COORDINATOR TAB -->
+         
             <TabItem Header="Programme Coordinator">
                 <Grid Margin="8">
                     <Grid.RowDefinitions>
